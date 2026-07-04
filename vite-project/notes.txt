@@ -1,0 +1,57 @@
+vite- Is a tool used to create a structure of react app's folder structure.
+use vite as a bundler.
+
+rafce - react arrow function export  component
+
+main app ka parent, index main ka parent.
+index->main->app
+
+install tailwind css using npm comment, tilwind.config.js file will create ,change content 
+
+form default behaviour- page will automatic reload when user click on submit.
+use e.preventDefault()
+
+for onClick/onChange like button click events we can use () brackets after function call only with arrow function.
+only insite arrow function.otherwise it will call automatically.
+
+e.target.value- target = input tag here, value is properrty of input tag.
+
+for input to handle change - 
+onchange = (e) => {
+    setUser(e.target.value)
+}
+
+<></> - empty tag,fragments.
+
+Rendering JSON data- same as passing proprs.
+write json data in App.jsx then use foeEach or map to map data in <card/>.
+inside Card.jsx use as a props and simply use it-{props.name},{props.age},etc
+
+axios- fetch data from api.
+we can use fake api for trial.
+const getData = async () => {
+  const response = await axios.get('http://picsum.photos/v2/list')
+  console.log(response);
+  
+}
+  <button onClick={getData}>Get Data</button>
+
+useState() hook must be difine in after main function like App(),Navabr()
+otherwise it will generate error.
+
+toast- flash show messages.
+
+useEffect-handle api responses.
+suppose you want data from axios api  without onclick then simple call getData function inside the useeffect hook.
+remove button,and use this
+  useEffect(() => {
+    getData()
+  }, [])
+
+  react router dom-external library.
+
+1.wrap <App/> inside <BrowserRouter> from main.jsx
+  2.use routes,route,link .
+
+
+  context api is use to centaize data.
